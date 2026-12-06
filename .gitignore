@@ -1,0 +1,11 @@
+qoder/
+hermes/
+browse/
+search/
+config.json
+*.lock
+cookie
+*.pem
+.env
+__pycache__/
+*.pyc
